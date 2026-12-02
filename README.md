@@ -31,15 +31,15 @@ curl -X POST "http://localhost:7012/excise/decision/vapingstamps/profile/v1" \
 |-------------------------|-------------|--------------------------------------------------------------------------------------|
 | GBVC0000200DS           | 200         | Scenario for successful response with approvalStatus = APPROVED                      |
 | GBVC0000266DS           | 200         | Scenario for successful response with approvalStatus = NOT_APPROVED                  |
-| GBVC0000401DS           | 401         | Scenario for unauthorised request to EIS returns 502 in vaping-stamps-api            |
-| GBVC0000403DS           | 403         | Scenario for forbidden request to EIS returns 502 in vaping-stamps-api               |
+| GBVC0000401DS           | 401         | Scenario for unauthorised request to EIS returns 503 in vaping-stamps-api            |
+| GBVC0000403DS           | 403         | Scenario for forbidden request to EIS returns 503 in vaping-stamps-api               |
 | GBVC0000422DS           | 422         | Scenario for missing stampsReferenceNumber in ETDS                                   |
 | GBVC1000422DS           | 422         | Scenario for missing vdsEmail in ETDS                                                |
 | GBVC2000422DS           | 422         | Scenario for repeated calls using the same stampsReferenceNumber                     |
-| GBVC0000500DS           | 500         | Scenario that returns success response with JSON to trigger 500 in vaping-stamps-api |
-| GBVC0000503DS           | 502         | Scenario that returns 502 from EIS and 502 in vaping-stamps-api                      |
-| GBVC1000503DS           | 500         | Scenario that returns 500 from EIS and 502 in vaping-stamps-api                      |
-| GBVC2000503DS           | 503         | Scenario that returns 503 from EIS and 502 in vaping-stamps-api                      |
+| GBVC0000500DS           | 200         | Scenario that returns success response with JSON to trigger 500 in vaping-stamps-api |
+| GBVC0000503DS           | 502         | Scenario that returns 502 from EIS and 503 in vaping-stamps-api                      |
+| GBVC1000503DS           | 500         | Scenario that returns 500 from EIS and 503 in vaping-stamps-api                      |
+| GBVC2000503DS           | 503         | Scenario that returns 503 from EIS and 503 in vaping-stamps-api                      |
 
 The 'GBVC' prefix can end with different letters that refer to Entities that have requested the service. The below table display the mapping between these letters and entities.
 
